@@ -19,6 +19,11 @@ Education
 
 Experience
 ======
+* **Advanced Security Engineer**, UbiComply Inc., Remote, Oct 2026 – Present
+  * Security research across post-quantum cryptography, AI/ML, and quantum technologies.
+  * Post-quantum cryptography engineering with ML-KEM, ML-DSA-65, FIPS 203/204, and TLS 1.3 hybrid key exchange.
+  * Building post-quantum discovery, signing, and evidence tooling; PQC readiness and certificate issuance.
+
 * **Research Intern (Short stay)**, Nara Institute of Science and Technology (NAIST), Nara, Japan, Feb 2026
   * Generative modeling for antiviral dengue peptides.
   * Awarded the JASSO Scholarship (Short Stay).
@@ -43,6 +48,7 @@ Publications
 
 Skills
 ======
+* **Security & PQC:** Post-quantum cryptography (ML-KEM, ML-DSA, FIPS 203/204), TLS 1.3 hybrid key exchange, PQC discovery/signing/evidence tooling, certificate issuance
 * **Programming:** Python, C/C++, SQL, NoSQL (basic)
 * **ML/AI:** PyTorch (primary), TensorFlow/Keras, scikit-learn
 * **Mobile:** Android (Java/Kotlin), Android Studio; TensorFlow Lite deployment (incl. NNAPI)
